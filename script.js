@@ -96,7 +96,7 @@ connectBtn.addEventListener("click", () => {
     qrContainer.classList.add("active");
     qrCode.innerHTML = "";
 
-    const address = "http://192.168.0.102:3000/?device=phone";
+    const address = window.location.origin + "/?device=phone";
 
     new QRCode(qrCode, {
         text: address,
@@ -133,11 +133,11 @@ fileInput.addEventListener("change", async () => {
             throw new Error(result.message);
         }
 
-     fileInfo.textContent = "✅ Fayl uğurla göndərildi!";
+        fileInfo.textContent = "✅ Fayl uğurla göndərildi!";
 
-setTimeout(() => {
-    location.href = "shared.html" + location.search;
-}, 2000);   
+        setTimeout(() => {
+            location.href = "shared.html" + location.search;
+        }, 2000);
 
     } catch (error) {
         fileInfo.textContent = "❌ " + error.message;
