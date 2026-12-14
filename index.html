@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Flash<span>Share</span></div>
+
+    <div class="header-right">
+        <div class="status">
+            <span class="status-dot"></span>
+            Hazırdır
+        </div>
+
+        <button id="menuBtn" class="menu-btn">⋮</button>
+
+        <div id="dropdownMenu" class="dropdown-menu">
+            <button onclick="location.href='shared.html'+location.search">
+                📁 Paylaşılan dosyalar
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h1>Fayllarını anında ötür.</h1>
+        <p>Telefonun və kompüterin arasında sürətli və rahat fayl paylaşımı.</p>
+    </section>
+
+    <section class="transfer-box">
+
+        <div class="device-icon">⇄</div>
+
+        <h2>Cihazlarını birləşdir</h2>
+        <p>QR kod yaradaraq digər cihazını qoş.</p>
+
+        <button id="connectBtn">Cihazı qoş</button>
+
+        <div id="qrContainer" class="qr-container">
+            <div id="qrcode"></div>
+            <p>Telefonunla QR kodu skan et.</p>
+        </div>
+
+        <div class="buttons">
+            <button id="sendBtn">↑ Fayl göndər</button>
+            <button id="receiveBtn">↓ Fayl qəbul et</button>
+        </div>
+
+        <input type="file" id="fileInput" hidden>
+
+        <div class="file-info" id="fileInfo">
+            Hələ heç bir fayl seçilməyib.
+        </div>
+
+    </section>
+
+    <section class="connection">
+
+        <div class="connection-card">
+            <h3>⚡ Local Transfer</h3>
+            <p>Eyni Wi-Fi şəbəkəsi ilə ötürmə.</p>
+        </div>
+
+        <div class="connection-card">
+            <h3>🌍 Internet Transfer</h3>
+            <p>Fərqli şəbəkələr arasında ötürmə.</p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    FlashShare © 2026 — Sürətli. Sadə. Təhlükəsiz.
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
